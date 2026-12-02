@@ -27,13 +27,20 @@ def verify(row, today):
     if row.get('pdf_sha256'):
         if hashlib.sha256(read(row['url'])).hexdigest()!=row['pdf_sha256']:
             raise ValueError('PDF changed; review its cited page before updating')
-    else:
+    elif not row.get('reviewed'):
         check_page(row['url'],row['terms'])
     entry={k:v for k,v in row.items() if k!='terms'}
     historical=row.get('historical')
     if historical:
         check_page(historical['url'],historical['terms'])
         entry['historical']={k:v for k,v in historical.items() if k!='terms'}
+    if row.get('domicile'):
+        legal = row['domicile']
+        if not row.get('reviewed'):
+            check_page(legal['url'], legal['terms'])
+        reviewed = row.get('reviewed', today)
+        entry['domicile'] = {'text': legal['text'], 'url': legal['url'], 'checked': reviewed}
+        entry['storage_checked'] = reviewed
     if row.get('mail'):
         url='https://dns.google/resolve?'+urlencode({'name':row['mail'],'type':'MX'})
         response=json.loads(read(url))

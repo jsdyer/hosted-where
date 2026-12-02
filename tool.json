@@ -1,7 +1,7 @@
 {
   "id": "hosted-where",
   "title": "Hosted Where",
-  "description": "Compare what Canadian institutions disclose about a service provider, mail gateway and storage location.",
+  "description": "Compare institutional hosting disclosures, email providers’ registered offices, published storage regions and observed incoming mail gateways.",
   "category": "liminal-tools",
   "tags": [
     "Canada",
@@ -17,7 +17,7 @@
   "access": "browser",
   "data_info": {
     "mode": "mixed",
-    "detail": "Institutional service guides document hosting and storage. Public MX answers for named mail services identify the receiving gateway.",
+    "detail": "Institutional guides, provider legal disclosures and product policies document each service. Dated DNS answers show incoming mail gateways.",
     "cadence": "Monthly",
     "probes": [
       {

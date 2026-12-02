@@ -1,6 +1,6 @@
 {
   "retrieved": "2026-11-19",
-  "count": 9,
+  "count": 11,
   "rows": [
     {
       "id": "dal-mail",
@@ -130,6 +130,58 @@
       "detail": "The Canadian Digital Service operates GC Forms and identifies AWS data centres in Canada. This statement covers the forms platform.",
       "url": "https://articles.alpha.canada.ca/forms-formulaires/why-gc-forms/",
       "mail": null
+    },
+    {
+      "id": "proton-mail",
+      "org": "Proton AG",
+      "region": "Switzerland",
+      "service": "Proton Mail",
+      "kind": "Email",
+      "operator": "Proton AG",
+      "location": "Switzerland, Germany or Norway",
+      "detail": "The product-specific privacy policy lists three possible countries for Proton Mail servers. It does not identify the location of an individual mailbox.",
+      "url": "https://proton.me/mail/privacy-policy",
+      "mail": "protonmail.com",
+      "domicile": {
+        "text": "Geneva, Switzerland",
+        "url": "https://proton.me/legal/privacy",
+        "checked": "2026-12-02"
+      },
+      "reviewed": "2026-12-02",
+      "storage_checked": "2026-12-02",
+      "mx": {
+        "url": "https://dns.google/resolve?name=protonmail.com&type=MX",
+        "answers": [
+          "10 mailsec.protonmail.ch.",
+          "5 mail.protonmail.ch."
+        ],
+        "retrieved": "2026-12-02"
+      }
+    },
+    {
+      "id": "tuta-mail",
+      "org": "Tutao GmbH",
+      "region": "Germany",
+      "service": "Tuta Mail",
+      "kind": "Email",
+      "operator": "Tutao GmbH",
+      "location": "Germany",
+      "detail": "Tuta states that it stores its data on servers in German data centres.",
+      "url": "https://tuta.com/security",
+      "mail": "tuta.com",
+      "domicile": {
+        "text": "Hanover, Germany",
+        "url": "https://tuta.com/imprint",
+        "checked": "2026-12-02"
+      },
+      "storage_checked": "2026-12-02",
+      "mx": {
+        "url": "https://dns.google/resolve?name=tuta.com&type=MX",
+        "answers": [
+          "0 mail.tutanota.de."
+        ],
+        "retrieved": "2026-12-02"
+      }
     }
   ]
 }

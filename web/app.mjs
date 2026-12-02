@@ -5,9 +5,10 @@ const p=new URLSearchParams(location.search);
 function drawCard(id){
  const r=data.rows.find(x=>x.id===id);const c=node('article');
  c.append(node('small',r.region+' · '+r.kind,'kicker'),node('h3',r.service),node('p',r.org),node('p',r.operator,'strong'),node('p','Storage evidence · '+r.location),node('p',r.detail),link('Read the service disclosure ↗',r.url+(r.pdf_page?'#page='+r.pdf_page:'')));
+ if(r.domicile) c.append(node('p','Registered office · '+r.domicile.text+' · checked '+r.domicile.checked),link('Legal disclosure ↗',r.domicile.url));
  if(r.mx){
    const mx=parseMX(r.mx.answers.join('\n'));
-   c.append(node('p','Incoming mail · '+[...new Set(mx.map(x=>x.provider))].join(', ')),link('Public MX answer ↗',r.mx.url));
+   c.append(node('p','Incoming mail · '+mx.map(x=>x.priority+' '+x.host).join(', ')+' · observed '+r.mx.retrieved),link('Public MX answer ↗',r.mx.url));
  }
  if(r.historical)c.append(node('p',r.historical.date+' · '+r.historical.detail),link('Read archived statement ↗',r.historical.url));
  return c;
@@ -38,7 +39,7 @@ async function start(){
    if([...el(id).options].some(o=>o.value===p.get(id)))el(id).value=p.get(id);
    el(id).onchange=render;
  }
- el('status').textContent=data.count+' service disclosures · Records checked '+data.retrieved;
+ el('status').textContent=data.count+' service disclosures · Institutional edition '+data.retrieved;
  el('interpret').onclick=explain;
  el('load').onclick=()=>{el('mx').value=data.rows.find(r=>r.id==='dal-mail').mx.answers.join('\n');explain();};
  el('csv').onclick=()=>download('hosting-evidence.csv',['Institution','Region','Service','Provider or operator','Published location','Source','Reviewed'],filtered.map(r=>[r.org,r.region,r.service,r.operator,r.location,r.url,data.retrieved]));

@@ -6,6 +6,7 @@ Compare what Canadian institutions disclose about a service provider, mail gatew
 
 <!-- coolcode:guide -->
 Compare Dalhousie email with University of Victoria OneDrive. One guide identifies the mail provider, while the other explicitly locates stored files in Canada. The MX interpreter also accepts records pasted privately.
+The provider comparison separates the operator’s registered office, disclosed storage countries and observed MX answers. Each field has its own dated source.
 <!-- /coolcode:guide -->
 
 ## Interpreting the evidence
@@ -14,7 +15,7 @@ Choose two institutional services, compare their stated providers and storage lo
 
 A provider name, a mail filtering service and a data location answer different questions. The two email services include a dated public MX observation in addition to the institution’s service description. A lower MX number is a higher delivery preference. A local interpreter reads DNS-over-HTTPS JSON, pasted answer-section text and priority/host pairs; no pasted input leaves the browser. The current guide and GC Notify’s archived July 2021 regional statement appear separately.
 
-The collector checks the quoted evidence terms monthly, verifies the Halifax guidebook PDF against its reviewed digest and updates the named mail observations through Google Public DNS. A missing required source, changed PDF or DNS error stops the refresh for review. Source checks confirm the reviewed material still exists; the index describes only the cited services.
+Where a provider page requires editorial review, the checked date in `sources/services.json` stays fixed until someone rereads the disclosure and updates the record. The mail exchanger carries its own retrieval date. The collector checks the other evidence terms monthly, verifies the Halifax guidebook PDF against its reviewed digest and updates the named mail observations through Google Public DNS. A missing required source, changed PDF or DNS error stops the refresh for review. Source checks confirm the reviewed material still exists; the index describes only the cited services.
 
 Run `python scripts/refresh.py` to update the public evidence, `node --test tests/*.test.mjs` and `python -m unittest discover -s tests` to test, and `python scripts/build.py` to produce the static site.
 
