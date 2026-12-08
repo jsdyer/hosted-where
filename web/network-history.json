@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "Google Public DNS JSON API; historical MX baseline imported from previously published dated evidence",
-  "last_attempt": null,
+  "last_attempt": "2026-12-08",
   "domains": {
     "dal.ca": {
       "observations": [
@@ -15,8 +15,42 @@
               ]
             }
           }
+        },
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "129.173.31.187"
+              ]
+            },
+            "AAAA": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "0 dal-ca.mail.protection.outlook.com."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "ns1.d-zone.ca.",
+                "ns2.d-zone.ca."
+              ]
+            }
+          }
         }
-      ]
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
     },
     "smu.ca": {
       "observations": [
@@ -30,8 +64,45 @@
               ]
             }
           }
+        },
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "166.117.195.235",
+                "166.117.67.131"
+              ]
+            },
+            "AAAA": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "10 smu-ca.mail.protection.outlook.com."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "dns0.smu.ca.",
+                "dns1.smu.ca.",
+                "ns1.d-zone.ca.",
+                "ns2.d-zone.ca."
+              ]
+            }
+          }
         }
-      ]
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
     },
     "protonmail.com": {
       "observations": [
@@ -46,8 +117,44 @@
               ]
             }
           }
+        },
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "185.70.42.12"
+              ]
+            },
+            "AAAA": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "10 mailsec.protonmail.ch.",
+                "5 mail.protonmail.ch."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "ns1.protonmail.com.",
+                "ns2.protonmail.com.",
+                "ns3.protonmail.com."
+              ]
+            }
+          }
         }
-      ]
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
     },
     "tuta.com": {
       "observations": [
@@ -61,8 +168,711 @@
               ]
             }
           }
+        },
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "185.205.69.12"
+              ]
+            },
+            "AAAA": {
+              "status": "ok",
+              "answers": [
+                "2a10:e000:1::12"
+              ]
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "0 mail.tutanota.de."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "ns-1138.awsdns-14.org.",
+                "ns-150.awsdns-18.com.",
+                "ns-1967.awsdns-53.co.uk.",
+                "ns-724.awsdns-26.net."
+              ]
+            }
+          }
         }
-      ]
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
+    },
+    "articles.alpha.canada.ca": {
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "108.138.85.120",
+                "108.138.85.22",
+                "108.138.85.69",
+                "108.138.85.86"
+              ]
+            },
+            "AAAA": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "ns-1030.awsdns-00.org.",
+                "ns-2032.awsdns-62.co.uk.",
+                "ns-239.awsdns-29.com.",
+                "ns-808.awsdns-37.net."
+              ]
+            }
+          }
+        }
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
+    },
+    "canada.ca": {
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "160.106.123.29",
+                "167.40.79.24",
+                "205.193.117.159",
+                "205.193.215.159"
+              ]
+            },
+            "AAAA": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "0 canada-ca.mail.protection.outlook.com."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "ns1.d-zone.ca.",
+                "ns10.ent.global.gc.ca.",
+                "ns11.ent.global.gc.ca.",
+                "ns2.d-zone.ca.",
+                "ns40.ent.global.gc.ca.",
+                "ns41.ent.global.gc.ca."
+              ]
+            }
+          }
+        }
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
+    },
+    "halifax.ca": {
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "150.171.109.73"
+              ]
+            },
+            "AAAA": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "10 halifax-ca.mail.protection.outlook.com."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "ns1-01.azure-dns.com.",
+                "ns2-01.azure-dns.net.",
+                "ns3-01.azure-dns.org.",
+                "ns4-01.azure-dns.info."
+              ]
+            }
+          }
+        }
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
+    },
+    "mcgill.ca": {
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "132.216.98.121"
+              ]
+            },
+            "AAAA": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "10 mcgill-ca.mail.protection.outlook.com."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "pens1.mcgill.ca.",
+                "pens2.mcgill.ca."
+              ]
+            }
+          }
+        }
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
+    },
+    "mun.ca": {
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "134.153.232.17"
+              ]
+            },
+            "AAAA": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "10 esa01.ucs.mun.ca.",
+                "10 esa02.ucs.mun.ca.",
+                "10 esa03.ucs.mun.ca.",
+                "10 esa04.ucs.mun.ca.",
+                "10 esa05.ucs.mun.ca.",
+                "10 esa06.ucs.mun.ca.",
+                "10 esa07.ucs.mun.ca.",
+                "10 esa08.ucs.mun.ca."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "ddi-dns-01-s.ucs.mun.ca.",
+                "ddi-dns-02-n.ucs.mun.ca."
+              ]
+            }
+          }
+        }
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
+    },
+    "notification.canada.ca": {
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "16.54.14.3",
+                "16.55.122.178",
+                "35.183.229.99"
+              ]
+            },
+            "AAAA": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "10 inbound-smtp.us-east-1.amazonaws.com."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "ns-1260.awsdns-29.org.",
+                "ns-2017.awsdns-60.co.uk.",
+                "ns-713.awsdns-25.net.",
+                "ns-89.awsdns-11.com."
+              ]
+            }
+          }
+        }
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
+    },
+    "sfu.ca": {
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "142.58.103.105",
+                "142.58.103.107",
+                "142.58.103.147",
+                "142.58.226.71"
+              ]
+            },
+            "AAAA": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "5 sfu-ca.mail.protection.outlook.com."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "ns1.sfu.ca.",
+                "ns2.sfu.ca.",
+                "ns3.sfu.ca."
+              ]
+            }
+          }
+        }
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
+    },
+    "ualberta.ca": {
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "52.32.177.72"
+              ]
+            },
+            "AAAA": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "5 mx.ualberta.ca."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "ns1.d-zone.ca.",
+                "ns1.ualberta.ca.",
+                "ns2.d-zone.ca.",
+                "ns2.ualberta.ca."
+              ]
+            }
+          }
+        }
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
+    },
+    "ubc.ca": {
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "52.223.56.149"
+              ]
+            },
+            "AAAA": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "6 esva.mail-relay.ubc.ca."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "dns3.ubc.ca.",
+                "hub.ubc.ca.",
+                "nightbird.eis.utoronto.ca."
+              ]
+            }
+          }
+        }
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
+    },
+    "umanitoba.ca": {
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "130.179.16.50"
+              ]
+            },
+            "AAAA": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "5 umanitoba-ca.mail.protection.outlook.com."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "ddi-ns1.cc.umanitoba.ca.",
+                "ddi-ns2.cc.umanitoba.ca.",
+                "ns-a.concordia.ca.",
+                "ns-b.concordia.ca.",
+                "ns-c.concordia.ca.",
+                "ns-d.concordia.ca.",
+                "ns1.d-zone.ca.",
+                "ns2.d-zone.ca."
+              ]
+            }
+          }
+        }
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
+    },
+    "uottawa.ca": {
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "137.122.9.76"
+              ]
+            },
+            "AAAA": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "0 uottawa-ca.mail.protection.outlook.com."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "ns1.d-zone.ca.",
+                "ns2.d-zone.ca."
+              ]
+            }
+          }
+        }
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
+    },
+    "upei.ca": {
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "20.48.225.96"
+              ]
+            },
+            "AAAA": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "0 upei-ca.mail.protection.outlook.com."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "az-dns1.upei.ca.",
+                "az-dns2.upei.ca.",
+                "ns1.d-zone.ca.",
+                "ns2.d-zone.ca."
+              ]
+            }
+          }
+        }
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
+    },
+    "usask.ca": {
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "128.233.195.103"
+              ]
+            },
+            "AAAA": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "10 usask-ca.mail.protection.outlook.com."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "ns1.d-zone.ca.",
+                "ns1.usask.ca.",
+                "ns2.d-zone.ca.",
+                "ns2.usask.ca."
+              ]
+            }
+          }
+        }
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
+    },
+    "utoronto.ca": {
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "23.185.0.1"
+              ]
+            },
+            "AAAA": {
+              "status": "ok",
+              "answers": [
+                "2620:12a:8000::1",
+                "2620:12a:8001::1"
+              ]
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "0 utoronto-ca.mail.protection.outlook.com."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "ns1.d-zone.ca.",
+                "ns2.d-zone.ca."
+              ]
+            }
+          }
+        }
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
+    },
+    "uvic.ca": {
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "142.104.197.120"
+              ]
+            },
+            "AAAA": {
+              "status": "ok",
+              "answers": [
+                "2607:f8f0:c10::100"
+              ]
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "0 uvic-ca.mail.protection.outlook.com."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "dns1.uvic.ca.",
+                "dns2.uvic.ca.",
+                "ns1.d-zone.ca.",
+                "ns2.d-zone.ca."
+              ]
+            }
+          }
+        }
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
+    },
+    "uwaterloo.ca": {
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "records": {
+            "A": {
+              "status": "ok",
+              "answers": [
+                "151.101.130.132",
+                "151.101.194.132",
+                "151.101.2.132",
+                "151.101.66.132"
+              ]
+            },
+            "AAAA": {
+              "status": "ok",
+              "answers": [
+                "2a04:4e42:200::645",
+                "2a04:4e42:400::645",
+                "2a04:4e42:600::645",
+                "2a04:4e42::645"
+              ]
+            },
+            "CNAME": {
+              "status": "NODATA",
+              "answers": []
+            },
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "10 mx1.hc503-62.ca.iphmx.com.",
+                "10 mx2.hc503-62.ca.iphmx.com."
+              ]
+            },
+            "NS": {
+              "status": "ok",
+              "answers": [
+                "cn-dns-ec2-new.uwaterloo.ca.",
+                "cn-dns-mc-new.uwaterloo.ca.",
+                "ext-dns-azure-a.uwaterloo.ca."
+              ]
+            }
+          }
+        }
+      ],
+      "last_attempt": "2026-12-08",
+      "failed_types": []
     }
   }
 }
