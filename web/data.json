@@ -1,6 +1,6 @@
 {
   "retrieved": "2026-11-19",
-  "count": 11,
+  "count": 28,
   "rows": [
     {
       "id": "dal-mail",
@@ -19,7 +19,8 @@
           "0 dal-ca.mail.protection.Outlook.Com."
         ],
         "retrieved": "2026-11-19"
-      }
+      },
+      "network_domain": "dal.ca"
     },
     {
       "id": "smu-mail",
@@ -38,7 +39,8 @@
           "10 smu-ca.mail.protection.outlook.com."
         ],
         "retrieved": "2026-11-19"
-      }
+      },
+      "network_domain": "smu.ca"
     },
     {
       "id": "sfu-cloud",
@@ -50,7 +52,8 @@
       "location": "On campus in BC",
       "detail": "The service description places this private cloud in the SFU Data Centre. It is an option for university operations and research.",
       "url": "https://www.sfu.ca/information-systems/services/sfu-cloud.html",
-      "mail": null
+      "mail": null,
+      "network_domain": "sfu.ca"
     },
     {
       "id": "ubc-cms",
@@ -62,7 +65,8 @@
       "location": "On campus in BC",
       "detail": "UBC describes on-campus hosting for sites in its WordPress CMS. The claim applies to this managed service.",
       "url": "https://cms.ubc.ca/about/scope-of-services/",
-      "mail": null
+      "mail": null,
+      "network_domain": "ubc.ca"
     },
     {
       "id": "uvic-files",
@@ -74,7 +78,8 @@
       "location": "Canada at rest",
       "detail": "UVic specifies Canada for OneDrive data at rest. This is a statement about file storage for this tenant.",
       "url": "https://onlineacademiccommunity.uvic.ca/O365/onedrive/",
-      "mail": null
+      "mail": null,
+      "network_domain": "uvic.ca"
     },
     {
       "id": "uvic-teams",
@@ -86,7 +91,8 @@
       "location": "Canada at rest; processing may cross borders",
       "detail": "UVic describes Canadian storage for Teams and says some automated processing may occur outside Canada.",
       "url": "https://onlineacademiccommunity.uvic.ca/O365/teams/",
-      "mail": null
+      "mail": null,
+      "network_domain": "uvic.ca"
     },
     {
       "id": "hrm-feedback",
@@ -100,7 +106,8 @@
       "url": "https://cdn.halifax.ca/sites/default/files/documents/business/planning-development/cc_planninganddevelopment_publicengagementguidebook_8.5x11-web-fillable.pdf",
       "mail": null,
       "pdf_sha256": "245338cd8bcb060e4d3fc72f1257e94192de6c7a43ab44efeb1b6e2c577bda30",
-      "pdf_page": 16
+      "pdf_page": 16,
+      "network_domain": "halifax.ca"
     },
     {
       "id": "gc-notify",
@@ -117,7 +124,8 @@
         "date": "2021-07",
         "url": "https://notification.canada.ca/security-old",
         "detail": "Archived security description identified the Montréal region."
-      }
+      },
+      "network_domain": "notification.canada.ca"
     },
     {
       "id": "gc-forms",
@@ -129,7 +137,8 @@
       "location": "Canadian data centres",
       "detail": "The Canadian Digital Service operates GC Forms and identifies AWS data centres in Canada. This statement covers the forms platform.",
       "url": "https://articles.alpha.canada.ca/forms-formulaires/why-gc-forms/",
-      "mail": null
+      "mail": null,
+      "network_domain": "articles.alpha.canada.ca"
     },
     {
       "id": "proton-mail",
@@ -156,7 +165,8 @@
           "5 mail.protonmail.ch."
         ],
         "retrieved": "2026-12-02"
-      }
+      },
+      "network_domain": "protonmail.com"
     },
     {
       "id": "tuta-mail",
@@ -181,7 +191,263 @@
           "0 mail.tutanota.de."
         ],
         "retrieved": "2026-12-02"
-      }
+      },
+      "network_domain": "tuta.com"
+    },
+    {
+      "id": "ualberta-gmail",
+      "org": "University of Alberta",
+      "region": "AB",
+      "service": "University Gmail and Google Drive",
+      "kind": "Collaboration",
+      "operator": "Google Workspace",
+      "location": "Unspecified",
+      "detail": "The storage-quota guidance identifies Gmail and My Drive as university Google Workspace services. This guidance does not identify a storage country.",
+      "url": "https://www.ualberta.ca/en/information-services-and-technology/initiatives/google-workspace-changes/index.html",
+      "mail": null,
+      "network_domain": "ualberta.ca",
+      "reviewed": "2026-12-08",
+      "storage_checked": "2026-12-08"
+    },
+    {
+      "id": "ualberta-rdss",
+      "org": "University of Alberta",
+      "region": "AB",
+      "service": "Research Data Storage Service",
+      "kind": "Research storage",
+      "operator": "University of Alberta",
+      "location": "On-site storage",
+      "detail": "University storage guidance describes an on-site research storage option. This disclosure applies to RDSS, not to Google Drive.",
+      "url": "https://www.ualberta.ca/en/information-services-and-technology/initiatives/google-workspace-changes/storage-guidance-for-your-data.html",
+      "mail": null,
+      "network_domain": "ualberta.ca",
+      "reviewed": "2026-12-08",
+      "storage_checked": "2026-12-08"
+    },
+    {
+      "id": "mun-staff-mail",
+      "org": "Memorial University of Newfoundland",
+      "region": "NL",
+      "service": "Faculty and staff Microsoft 365 email",
+      "kind": "Email",
+      "operator": "Microsoft 365",
+      "location": "Unspecified",
+      "detail": "The migration FAQ identifies Microsoft 365 email for employees and explicitly says Canadian storage is not guaranteed. This is not evidence that any particular mailbox is abroad.",
+      "url": "https://www.mun.ca/cio/it-services/communication-and-collaboration/microsoft-365/microsoft-365-email-migration-faq/",
+      "mail": null,
+      "network_domain": "mun.ca",
+      "reviewed": "2026-12-08",
+      "storage_checked": "2026-12-08"
+    },
+    {
+      "id": "mun-student-mail",
+      "org": "Memorial University of Newfoundland",
+      "region": "NL",
+      "service": "Student and alumni MUNmail (migration FAQ)",
+      "kind": "Email",
+      "operator": "Google Workspace",
+      "location": "Unspecified",
+      "detail": "The migration FAQ describes Google-provided MUNmail for students and alumni at the time of that announcement. Confirm current eligibility with Memorial; no storage country is stated for MUNmail.",
+      "url": "https://www.mun.ca/cio/it-services/communication-and-collaboration/microsoft-365/microsoft-365-email-migration-faq/",
+      "mail": null,
+      "network_domain": "mun.ca",
+      "reviewed": "2026-12-08",
+      "storage_checked": "2026-12-08"
+    },
+    {
+      "id": "uottawa-m365",
+      "org": "University of Ottawa",
+      "region": "ON",
+      "service": "Microsoft 365 email and collaboration",
+      "kind": "Collaboration",
+      "operator": "Microsoft 365",
+      "location": "Canada at rest; some processing may cross borders",
+      "detail": "The university’s Copilot guidance identifies Canadian storage for email, files and Teams, and notes that certain Copilot operations may be briefly processed abroad.",
+      "url": "https://www.uottawa.ca/about-us/artificial-intelligence/information-technology/copilot-corner",
+      "mail": null,
+      "network_domain": "uottawa.ca",
+      "reviewed": "2026-12-08",
+      "storage_checked": "2026-12-08"
+    },
+    {
+      "id": "umanitoba-m365",
+      "org": "University of Manitoba",
+      "region": "MB",
+      "service": "Microsoft 365 Education",
+      "kind": "Collaboration",
+      "operator": "Microsoft 365",
+      "location": "Toronto and Québec City, Canada",
+      "detail": "The university’s service guide identifies Microsoft data centres in Toronto and Quebec City for its Microsoft 365 environment. It does not establish the location of every processing operation.",
+      "url": "https://umanitoba.ca/information-services-technology/welcome-microsoft-365",
+      "mail": null,
+      "network_domain": "umanitoba.ca",
+      "reviewed": "2026-12-08",
+      "storage_checked": "2026-12-08"
+    },
+    {
+      "id": "waterloo-onedrive",
+      "org": "University of Waterloo",
+      "region": "ON",
+      "service": "OneDrive (migrated N: drives)",
+      "kind": "File storage",
+      "operator": "Microsoft 365",
+      "location": "Canada at rest",
+      "detail": "The university’s migration guidance states that the migrated OneDrive data is encrypted at rest and stored in Canada.",
+      "url": "https://uwaterloo.ca/microsoft-365/microsoft-365-program/migrating-n-drives-onedrive",
+      "mail": null,
+      "network_domain": "uwaterloo.ca",
+      "reviewed": "2026-12-08",
+      "storage_checked": "2026-12-08"
+    },
+    {
+      "id": "waterloo-sharepoint",
+      "org": "University of Waterloo",
+      "region": "ON",
+      "service": "SharePoint Online and Teams (migrated R: drives)",
+      "kind": "Collaboration",
+      "operator": "Microsoft 365",
+      "location": "Canada at rest",
+      "detail": "The university describes Canadian storage for the shared-drive migration to SharePoint Online and Teams. The statement is scoped to that migration.",
+      "url": "https://uwaterloo.ca/microsoft-365/microsoft-365-program/migrating-r-drives-sharepoint-online-andor-teams",
+      "mail": null,
+      "network_domain": "uwaterloo.ca",
+      "reviewed": "2026-12-08",
+      "storage_checked": "2026-12-08"
+    },
+    {
+      "id": "mcgill-onedrive",
+      "org": "McGill University",
+      "region": "QC",
+      "service": "Student OneDrive",
+      "kind": "File storage",
+      "operator": "Microsoft 365",
+      "location": "Unspecified",
+      "detail": "The course catalogue identifies Microsoft 365 cloud file storage for students; the cited service description does not specify the storage country.",
+      "url": "https://coursecatalogue.mcgill.ca/en/regulations/university/it-services/",
+      "mail": null,
+      "network_domain": "mcgill.ca",
+      "reviewed": "2026-12-08",
+      "storage_checked": "2026-12-08"
+    },
+    {
+      "id": "usask-google",
+      "org": "University of Saskatchewan",
+      "region": "SK",
+      "service": "Google Workspace for Education tenant",
+      "kind": "Collaboration",
+      "operator": "Google Workspace",
+      "location": "Canada (tenant configuration)",
+      "detail": "USask’s AI data-handling guidance identifies a Google Workspace tenant configured for Canadian residency. It cautions that residency depends on tenant configuration and the specific agreement.",
+      "url": "https://leadership.usask.ca/administration/portfolio/avp-ict/ai-data-handling-guidelines.php",
+      "mail": null,
+      "network_domain": "usask.ca",
+      "reviewed": "2026-12-08",
+      "storage_checked": "2026-12-08"
+    },
+    {
+      "id": "usask-microsoft",
+      "org": "University of Saskatchewan",
+      "region": "SK",
+      "service": "Microsoft environment",
+      "kind": "Collaboration",
+      "operator": "Microsoft 365",
+      "location": "Canadian regions; AI processing may cross borders",
+      "detail": "USask identifies Canadian provisioning for its Microsoft environment and distinguishes stored content from AI processing that may occur outside Canada.",
+      "url": "https://leadership.usask.ca/administration/portfolio/avp-ict/ai-data-handling-guidelines.php",
+      "mail": null,
+      "network_domain": "usask.ca",
+      "reviewed": "2026-12-08",
+      "storage_checked": "2026-12-08"
+    },
+    {
+      "id": "usask-aws",
+      "org": "University of Saskatchewan",
+      "region": "SK",
+      "service": "AWS environment",
+      "kind": "Cloud infrastructure",
+      "operator": "Amazon Web Services",
+      "location": "Canadian regions; cross-region features possible",
+      "detail": "USask identifies Canadian provisioning for its AWS environment. The guidance cautions that cross-region inference can process information elsewhere unless constrained.",
+      "url": "https://leadership.usask.ca/administration/portfolio/avp-ict/ai-data-handling-guidelines.php",
+      "mail": null,
+      "network_domain": "usask.ca",
+      "reviewed": "2026-12-08",
+      "storage_checked": "2026-12-08"
+    },
+    {
+      "id": "upei-onedrive",
+      "org": "University of Prince Edward Island",
+      "region": "PE",
+      "service": "Microsoft 365 and OneDrive",
+      "kind": "File storage",
+      "operator": "Microsoft 365",
+      "location": "Unspecified",
+      "detail": "Faculty of Medicine technology guidance identifies Microsoft 365 and OneDrive as available to university account holders without specifying a storage country.",
+      "url": "https://medicine.upei.ca/faculty-of-medicine-solutions/",
+      "mail": null,
+      "network_domain": "upei.ca",
+      "reviewed": "2026-12-08",
+      "storage_checked": "2026-12-08"
+    },
+    {
+      "id": "uoft-oise-m365",
+      "org": "University of Toronto – OISE",
+      "region": "ON",
+      "service": "Microsoft 365 services (OISE)",
+      "kind": "Collaboration",
+      "operator": "Microsoft 365",
+      "location": "Unspecified",
+      "detail": "OISE’s data-protection guidance identifies Exchange Online, SharePoint, OneDrive and Teams. This guidance does not establish a storage region for these services.",
+      "url": "https://www.oise.utoronto.ca/home/educationcommons/cybersecurity/protecting-data",
+      "mail": null,
+      "network_domain": "utoronto.ca",
+      "reviewed": "2026-12-08",
+      "storage_checked": "2026-12-08"
+    },
+    {
+      "id": "ubc-emeriti-mail",
+      "org": "University of British Columbia",
+      "region": "BC",
+      "service": "Emeriti Exchange Online email",
+      "kind": "Email",
+      "operator": "Microsoft 365",
+      "location": "Unspecified",
+      "detail": "UBC reports that emeriti accounts moved from on-premises FASmail to Exchange Online on August 19, 2025. The transition notice does not establish the cloud storage region.",
+      "url": "https://it.ubc.ca/projects/ubc-emeriti-email-transition",
+      "mail": null,
+      "network_domain": "ubc.ca",
+      "reviewed": "2026-12-08",
+      "storage_checked": "2026-12-08"
+    },
+    {
+      "id": "gc-private-cloud",
+      "org": "Government of Canada",
+      "region": "Federal",
+      "service": "GC Private Cloud",
+      "kind": "Cloud infrastructure",
+      "operator": "Shared Services Canada",
+      "location": "Canadian data centres",
+      "detail": "SSC’s 2025–26 results report describes its GC Private Cloud as hosted in Canadian data centres. The statement does not describe every GC workload or commercial cloud service.",
+      "url": "https://www.canada.ca/en/shared-services/corporate/about-us/transparency/departmental-results-reports/2025-26-departmental-results-report-2025-26.html",
+      "mail": null,
+      "network_domain": "canada.ca",
+      "reviewed": "2026-12-08",
+      "storage_checked": "2026-12-08"
+    },
+    {
+      "id": "gc-ai-platform",
+      "org": "Government of Canada",
+      "region": "Federal",
+      "service": "GC AI Platform",
+      "kind": "AI infrastructure",
+      "operator": "Shared Services Canada",
+      "location": "Canadian systems (SSC statement)",
+      "detail": "SSC describes the platform as Canadian-built with sensitive data protected in Canadian systems under Canadian control. The service page does not identify individual facilities.",
+      "url": "https://www.canada.ca/en/shared-services/services/gc-ai/gc-ai-platform.html",
+      "mail": null,
+      "network_domain": "canada.ca",
+      "reviewed": "2026-12-08",
+      "storage_checked": "2026-12-08"
     }
   ]
 }

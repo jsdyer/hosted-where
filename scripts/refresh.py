@@ -30,6 +30,8 @@ def verify(row, today):
     elif not row.get('reviewed'):
         check_page(row['url'],row['terms'])
     entry={k:v for k,v in row.items() if k!='terms'}
+    if row.get('reviewed'):
+        entry['storage_checked']=row['reviewed']
     historical=row.get('historical')
     if historical:
         check_page(historical['url'],historical['terms'])

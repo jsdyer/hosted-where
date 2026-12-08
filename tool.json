@@ -1,14 +1,17 @@
 {
   "id": "hosted-where",
   "title": "Hosted Where",
-  "description": "Compare institutional hosting disclosures, email providers’ registered offices, published storage regions and observed incoming mail gateways.",
+  "description": "Compare published hosting and data-residency disclosures from Canadian institutions, inspect public DNS and routing networks, and follow dated DNS changes.",
   "category": "liminal-tools",
   "tags": [
     "Canada",
     "hosting",
     "universities",
     "mail",
-    "data residency"
+    "data residency",
+    "DNS",
+    "ASN",
+    "cloud"
   ],
   "icon": "network",
   "url": "/hosted-where/",
@@ -17,7 +20,7 @@
   "access": "browser",
   "data_info": {
     "mode": "mixed",
-    "detail": "Institutional guides, provider legal disclosures and product policies document each service. Dated DNS answers show incoming mail gateways.",
+    "detail": "Dated institutional and provider disclosures, monthly public DNS observations, and optional live Google Public DNS and RIPEstat lookups. Network signals do not establish data residency.",
     "cadence": "Monthly",
     "probes": [
       {

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "source": "Google Public DNS JSON API; historical MX baseline imported from previously published dated evidence",
+  "last_attempt": null,
+  "domains": {
+    "dal.ca": {
+      "observations": [
+        {
+          "date": "2026-11-19",
+          "records": {
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "0 dal-ca.mail.protection.outlook.com."
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "smu.ca": {
+      "observations": [
+        {
+          "date": "2026-11-19",
+          "records": {
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "10 smu-ca.mail.protection.outlook.com."
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "protonmail.com": {
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "records": {
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "10 mailsec.protonmail.ch.",
+                "5 mail.protonmail.ch."
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "tuta.com": {
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "records": {
+            "MX": {
+              "status": "ok",
+              "answers": [
+                "0 mail.tutanota.de."
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}
