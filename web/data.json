@@ -1,5 +1,5 @@
 {
-  "retrieved": "2026-11-19",
+  "retrieved": "2026-12-12",
   "count": 28,
   "rows": [
     {
@@ -13,14 +13,14 @@
       "detail": "Dalhousie identifies Microsoft 365 as the platform for its university email. The current onboarding guide gives no storage country.",
       "url": "https://www.dal.ca/dept/its/new.html",
       "mail": "dal.ca",
+      "network_domain": "dal.ca",
       "mx": {
         "url": "https://dns.google/resolve?name=dal.ca&type=MX",
         "answers": [
-          "0 dal-ca.mail.protection.Outlook.Com."
+          "0 dal-ca.mail.protection.outlook.com."
         ],
-        "retrieved": "2026-11-19"
-      },
-      "network_domain": "dal.ca"
+        "retrieved": "2026-12-12"
+      }
     },
     {
       "id": "smu-mail",
@@ -33,14 +33,14 @@
       "detail": "The university directs students to their SMU Outlook account. The student guide establishes the mail product.",
       "url": "https://www.smu.ca/future-students/nextsteps/",
       "mail": "smu.ca",
+      "network_domain": "smu.ca",
       "mx": {
         "url": "https://dns.google/resolve?name=smu.ca&type=MX",
         "answers": [
           "10 smu-ca.mail.protection.outlook.com."
         ],
-        "retrieved": "2026-11-19"
-      },
-      "network_domain": "smu.ca"
+        "retrieved": "2026-12-12"
+      }
     },
     {
       "id": "sfu-cloud",
@@ -157,6 +157,7 @@
         "checked": "2026-12-02"
       },
       "reviewed": "2026-12-02",
+      "network_domain": "protonmail.com",
       "storage_checked": "2026-12-02",
       "mx": {
         "url": "https://dns.google/resolve?name=protonmail.com&type=MX",
@@ -164,9 +165,8 @@
           "10 mailsec.protonmail.ch.",
           "5 mail.protonmail.ch."
         ],
-        "retrieved": "2026-12-02"
-      },
-      "network_domain": "protonmail.com"
+        "retrieved": "2026-12-12"
+      }
     },
     {
       "id": "tuta-mail",
@@ -182,17 +182,17 @@
       "domicile": {
         "text": "Hanover, Germany",
         "url": "https://tuta.com/imprint",
-        "checked": "2026-12-02"
+        "checked": "2026-12-12"
       },
-      "storage_checked": "2026-12-02",
+      "network_domain": "tuta.com",
+      "storage_checked": "2026-12-12",
       "mx": {
         "url": "https://dns.google/resolve?name=tuta.com&type=MX",
         "answers": [
           "0 mail.tutanota.de."
         ],
-        "retrieved": "2026-12-02"
-      },
-      "network_domain": "tuta.com"
+        "retrieved": "2026-12-12"
+      }
     },
     {
       "id": "ualberta-gmail",
