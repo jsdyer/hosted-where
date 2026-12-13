@@ -1,5 +1,5 @@
 {
-  "retrieved": "2026-12-12",
+  "retrieved": "2026-12-13",
   "count": 28,
   "rows": [
     {
@@ -19,7 +19,7 @@
         "answers": [
           "0 dal-ca.mail.protection.outlook.com."
         ],
-        "retrieved": "2026-12-12"
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -39,7 +39,7 @@
         "answers": [
           "10 smu-ca.mail.protection.outlook.com."
         ],
-        "retrieved": "2026-12-12"
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -165,7 +165,7 @@
           "10 mailsec.protonmail.ch.",
           "5 mail.protonmail.ch."
         ],
-        "retrieved": "2026-12-12"
+        "retrieved": "2026-12-13"
       }
     },
     {
@@ -182,16 +182,16 @@
       "domicile": {
         "text": "Hanover, Germany",
         "url": "https://tuta.com/imprint",
-        "checked": "2026-12-12"
+        "checked": "2026-12-13"
       },
       "network_domain": "tuta.com",
-      "storage_checked": "2026-12-12",
+      "storage_checked": "2026-12-13",
       "mx": {
         "url": "https://dns.google/resolve?name=tuta.com&type=MX",
         "answers": [
           "0 mail.tutanota.de."
         ],
-        "retrieved": "2026-12-12"
+        "retrieved": "2026-12-13"
       }
     },
     {
