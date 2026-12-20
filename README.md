@@ -4,6 +4,8 @@
 
 Compare what Canadian institutions disclose about a service provider, mail gateway and storage location.
 
+Choose a pair of services or pick a name in the directory for A and use the neighbouring button for B. The summary separates the institution, operator and disclosed storage. Swap the two columns or reopen the URL to revisit a pair. The full disclosure links stay below the summary.
+
 <!-- coolcode:guide -->
 Compare Dalhousie email with University of Victoria OneDrive. One guide identifies the mail provider, while the other explicitly locates stored files in Canada. The MX interpreter also accepts records pasted privately.
 Try the public hostname investigator for A, AAAA, CNAME, MX and NS records, and RIPEstat routing prefixes and AS holders. Compare dated monthly DNS observations for known institutions. DNS and routing evidence never substitutes for a storage disclosure.

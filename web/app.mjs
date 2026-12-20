@@ -4,26 +4,60 @@ let data,filtered;
 const p=new URLSearchParams(location.search);
 function drawCard(id){
  const r=data.rows.find(x=>x.id===id);const c=node('article');
- c.append(node('small',r.region+' · '+r.kind,'kicker'),node('h3',r.service),node('p',r.org),node('p',r.operator,'strong'),node('p','Storage evidence · '+r.location),node('p',r.detail),link('Read the service disclosure ↗',r.url+(r.pdf_page?'#page='+r.pdf_page:'')));
+ c.append(node('small',r.region+' · '+r.kind,'kicker'),node('h3',r.service),node('p',r.org),node('p',r.operator,'strong'),node('p','Storage evidence · '+r.location),node('p',r.detail),link('Read the service disclosure',r.url+(r.pdf_page?'#page='+r.pdf_page:'')));
  if(r.storage_checked || r.reviewed)c.append(node('p','Disclosure reviewed · '+(r.storage_checked||r.reviewed),'fine'));
  if(r.network_domain){const b=node('button','Inspect public DNS: '+r.network_domain);b.onclick=()=>{el('network-host').value=r.network_domain;el('network').scrollIntoView();el('network-host').focus();};c.append(b,node('p','Domain-level context, not necessarily the endpoint for this service.','fine'));}
- if(r.domicile) c.append(node('p','Registered office · '+r.domicile.text+' · checked '+r.domicile.checked),link('Legal disclosure ↗',r.domicile.url));
+ if(r.domicile) c.append(node('p','Registered office · '+r.domicile.text+' · checked '+r.domicile.checked),link('Legal disclosure',r.domicile.url));
  if(r.mx){
    const mx=parseMX(r.mx.answers.join('\n'));
-   c.append(node('p','Incoming mail · '+mx.map(x=>x.priority+' '+x.host).join(', ')+' · observed '+r.mx.retrieved),link('Public MX answer ↗',r.mx.url));
+   c.append(node('p','Incoming mail · '+mx.map(x=>x.priority+' '+x.host).join(', ')+' · observed '+r.mx.retrieved),link('Public MX answer',r.mx.url));
  }
- if(r.historical)c.append(node('p',r.historical.date+' · '+r.historical.detail),link('Read archived statement ↗',r.historical.url));
+ if(r.historical)c.append(node('p',r.historical.date+' · '+r.historical.detail),link('Read archived statement',r.historical.url));
  return c;
 }
+function renderPair() {
+ const first=el('first').value, second=el('second').value;
+ const same=first===second;
+ const services=[...new Set([first,second])].map(id=>data.rows.find(r=>r.id===id));
+ el('swap').disabled=same;
+ const comparison=node('div',undefined,'matrix');
+ for(const [key,label] of [['org','Institution or provider'],['service','Selected service'],['operator','Service operator'],['location','Published storage']]){
+   const line=node('div',undefined,'attribute '+key);
+   line.append(node('strong',label));
+   services.forEach((service,i)=>{
+     const cell=node('div');
+     cell.append(node('b',i?'B':same?'A+B':'A',i?'side right':'side'),node('span',service[key]));
+     line.append(cell);
+   });
+   comparison.append(line);
+ }
+ el('summary').replaceChildren(comparison);
+ if(same) el('summary').append(node('p','Both selectors show the same service. Pick another service to compare.'));
+ el('pair').replaceChildren(...services.map(r=>drawCard(r.id)));
+ for (const key of el('examples').querySelectorAll('button')) {
+   key.setAttribute('aria-pressed',String(key.dataset.a===first && key.dataset.b===second));
+ }
+}
+
+function setPair(first,second) {
+ el('first').value=first;
+ el('second').value=second;
+ render();
+}
+
 function render(){
- el('pair').replaceChildren(...[...new Set([el('first').value,el('second').value])].map(drawCard));
+ renderPair();
  const q=el('search').value.trim().toLowerCase();
  filtered=subset(data.rows,el('region').value,el('scope').value).filter(r=>!q||[r.org,r.service,r.operator,r.location,r.detail,r.network_domain].join(' ').toLowerCase().includes(q));
- el('matches').textContent=filtered.length+' matching services. Select a service below to compare it.';
+ el('matches').textContent=filtered.length+' matching services. Choose a name for A or use the button for B.';
  el('rows').replaceChildren(...filtered.map(r=>{
    const tr=node('tr'), td=node('td'), button=node('button',r.org+' · '+r.service);
    button.onclick=()=>{el('first').value=r.id;render();el('first').focus();};
-   td.append(button);tr.append(td,node('td',r.operator),node('td',r.location));return tr;
+   const add=node('button','Use for B');
+   add.className='use-second';
+   add.setAttribute('aria-label','Use for B · '+r.org+' · '+r.service);
+   add.onclick=()=>{el('second').value=r.id;render();el('second').focus();};
+   td.append(button,add);tr.append(td,node('td',r.operator),node('td',r.location));return tr;
  }));
  const url=new URL(location.href);for(const id of ['first','second','region','scope'])url.searchParams.set(id,el(id).value);
  history.replaceState(null,'',url);
@@ -41,6 +75,13 @@ async function start(){
  for(const id of ['first','second','region','scope']){
    if([...el(id).options].some(o=>o.value===p.get(id)))el(id).value=p.get(id);
    el(id).onchange=render;
+ }
+ el('swap').onclick=()=>setPair(el('second').value,el('first').value);
+ for(const key of el('examples').querySelectorAll('button')){
+   const {a,b}=key.dataset;
+   key.hidden=![a,b].every(id=>data.rows.some(r=>r.id===id));
+   key.disabled=key.hidden;
+   key.onclick=()=>setPair(a,b);
  }
  el('status').textContent=data.count+' service disclosures · Automated edition checked '+data.retrieved+' · Individually reviewed additions carry their own dates';
  const orgs=new Set(data.rows.map(r=>r.org));

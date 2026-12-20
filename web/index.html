@@ -1,10 +1,33 @@
-<!doctype html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{{DESCRIPTION}}"><title>Hosting Disclosures and Email Provider Jurisdictions · CoolCode</title><link rel="stylesheet" href="./style.css"><script src="./app.mjs" type="module"></script><script src="./network.mjs" type="module"></script><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
+<!doctype html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="{{DESCRIPTION}}"><title>Hosting Disclosures and Email Provider Jurisdictions · CoolCode</title><link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./compare.css"><script src="./app.mjs?v=disclosures" type="module"></script><script src="./network.mjs" type="module"></script><script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
 <link rel="canonical" href="https://coolcode.ca/hosted-where/">
-</head><body data-tool-id="{{TOOL_ID}}"><a href="#main" class="skip">Skip to results</a><header><nav><a href="https://coolcode.ca/">← CoolCode</a><a href="{{SOURCE_URL}}">Source &amp; guide ↗</a></nav><div class="head"><small>Canada · Service evidence &amp; public DNS</small><h1>{{TITLE}}</h1><p>Pick two services and compare the evidence for who operates each one, where data is disclosed to be stored, and what public network records can — and cannot — establish.</p></div></header><main id="main"><p><small>No CoolCode account · No ads · <a href="/about/#our-commitments">How CoolCode works</a></small></p><p id="status" class="status" role="status">Loading published records…</p>
+</head><body data-tool-id="{{TOOL_ID}}"><a href="#main" class="skip">Skip to results</a><header><nav><a href="https://coolcode.ca/">← CoolCode</a><a href="{{SOURCE_URL}}">Source &amp; guide</a></nav><div class="head"><div>
+<small>Service disclosures / Canada &amp; abroad</small>
+<h1>{{TITLE}}</h1>
+<p>Who runs a service, and where does it store your data? Compare what two providers or institutions publish.</p>
+</div></div></header>
+<main id="main">
+<section id="compare" aria-label="Compare two services">
+  <div class="select-pair">
+    <label for="first"><span><b class="side">A</b> First service</span><select id="first"></select></label>
+    <button id="swap" type="button" aria-label="Swap services" title="Swap services" disabled>⇄</button>
+    <label for="second"><span><b class="side right">B</b> Compare with</span><select id="second"></select></label>
+  </div>
+  <div class="examples" id="examples"><strong>Try a pair</strong>
+    <button disabled data-a="dal-mail" data-b="uvic-files">Campus services</button>
+    <button disabled data-a="gc-forms" data-b="gc-notify">Federal services</button>
+    <button disabled data-a="proton-mail" data-b="tuta-mail">Private email</button>
+    <a href="#directory">Browse all services ↓</a>
+  </div>
+  <div id="summary" aria-live="polite"></div>
+  <p class="fine" id="caution">“Unspecified” means the cited disclosure gives no storage location. Public DNS records alone cannot establish it.</p>
+  <p id="status" class="status" role="status">Loading published records…</p>
+</section>
+<section class="sheet"><div class="row"><h2>Compare the evidence</h2><a href="#compare">Change services ↑</a></div>
+<div class="grid" id="pair" aria-live="polite"></div>
 <p class="feature-link"><a href="./providers/">Compare Proton Mail and Tuta provider disclosures.</a></p>
-<div class="controls"><label>First service<select id="first"></select></label><label>Compare with<select id="second"></select></label></div>
-<section class="sheet"><div id="coverage" class="fine"></div><h2>Compare the evidence</h2><div class="grid" id="pair" aria-live="polite"></div></section>
-<section class="sheet"><div class="row"><h2>Browse institutions and providers</h2><button id="csv">Download filtered records (.csv)</button></div><div class="controls"><label>Find institution or service<input id="search" type="search" placeholder="e.g. Manitoba, Microsoft, email"></label><label>Region<select id="region"><option value="">All regions</option></select></label><label>Published storage location<select id="scope"><option value="">All evidence</option><option value="known">Location specified</option><option value="unknown">Location unspecified</option></select></label></div><p id="matches" role="status"></p><div class="scroll"><table><thead><tr><th>Institution and service</th><th>Provider or operator</th><th>Storage evidence</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<div id="coverage" class="fine"></div></section>
+<p data-coolcode-commitments><small>No CoolCode account · No ads · <a href="/about/#our-commitments">How CoolCode works</a></small></p>
+<section class="sheet" id="directory"><div class="row"><h2>Browse institutions and providers</h2><button id="csv">Download filtered records (.csv)</button></div><div class="controls"><label>Find institution or service<input id="search" type="search" placeholder="e.g. Manitoba, Microsoft, email"></label><label>Region<select id="region"><option value="">All regions</option></select></label><label>Published storage location<select id="scope"><option value="">All evidence</option><option value="known">Location specified</option><option value="unknown">Location unspecified</option></select></label></div><p id="matches" role="status"></p><div class="scroll"><table><thead><tr><th>Institution and service</th><th>Provider or operator</th><th>Storage evidence</th></tr></thead><tbody id="rows"></tbody></table></div></section>
 <section class="sheet" id="network"><h2>Investigate a public hostname</h2>
 <p>Look up the published DNS of a website or mail domain. A public address or routing network is not proof of who stores a service’s data or which country it is stored in.</p>
 <form id="network-form" class="controls"><label>Choose a tracked institution/provider domain<select id="network-preset"><option value="">Select a domain</option></select></label><label>Or enter a public hostname<input id="network-host" type="text" placeholder="dal.ca" maxlength="253" autocomplete="off" spellcheck="false" required></label><button id="network-go" type="submit">Look up DNS and networks</button></form>

@@ -32,8 +32,21 @@ def main():
                 page.wait_for_selector('#pair article')
                 assert 'Dalhousie' in page.locator('#pair').inner_text()
                 assert 'University of Manitoba' in page.locator('#first').inner_text()
+                page.click('[data-a="gc-forms"]')
+                assert page.input_value('#second') == 'gc-notify'
+                assert 'Canadian data centres' in page.inner_text('#summary .location')
+                page.click('#swap')
+                assert page.input_value('#second') == 'gc-forms'
+                page.reload()
+                page.wait_for_selector('#pair article')
+                assert page.input_value('#first') == 'gc-notify'
+                page.select_option('#first', 'gc-forms')
+                assert page.is_disabled('#swap') and page.locator('#pair article').count() == 1
                 page.fill('#search','Manitoba')
                 assert page.locator('#rows tr').count()==1
+                page.click('#rows .use-second')
+                assert page.input_value('#second') == 'umanitoba-m365'
+                assert 'Manitoba' in page.inner_text('#summary')
                 page.fill('#search','')
                 page.wait_for_function("document.querySelector('#history-domain').options.length > 1")
                 page.select_option('#history-domain','dal.ca')
